@@ -4,7 +4,7 @@
 2）git add + 文件名 将文件添加到库（repository）
 3）git commit 将文件提交到库 -m + "解释性文字" 这个参数是用来添加解释说明的
 4）git status 查看当前仓库状态
-5）git diff + 文件名 查看修改内容
+5）git diff + 文件名 查看修改内容(只能查看当前未提交的版本与库内最新版本的区别)
 6）git log 查看修改日志 --pretty=oneline 参数用来简化输出内容 大串的数字是commit id 
 7）git reset HEAD^ 是将版本回溯到上一个回溯到第几个就用几个^ 如果数字太大可以HEAD~100
   --hard会回退到上个版本的已提交状态，而--soft会回退到上个版本的未提交状态，--mixed会回退到上个版本已添加但未提交的状态。
